@@ -1,5 +1,5 @@
 ## Hi there 👋
-![Banner Image](banner.png)
+![Banner Image](banner.jpg)
 
 <!--
 **snmweragodage/snmweragodage** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
